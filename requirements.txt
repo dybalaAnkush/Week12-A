@@ -1,0 +1,6 @@
+# Runtime dependencies for the planned implementations
+cryptography>=42.0
+Pillow>=10.0
+
+# Test dependency
+pytest>=8.0
